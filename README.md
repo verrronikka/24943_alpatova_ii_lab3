@@ -40,7 +40,7 @@
 
 ## Подготовка датасета
 
-- Скачать zip-архив по ссылке: [https://www.kaggle.com/datasets/alexattia/the-simpsons-characters-dataset](https://zenodo.org/records/14546832)
+- Скачать zip-архив по ссылке: [https://zenodo.org/records/14546832]
 - Расархировать в папку data.
 
 ## Как воспроизвести
